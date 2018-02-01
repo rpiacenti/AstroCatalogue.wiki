@@ -4,7 +4,7 @@ AstroCatalogo is a mobile application, developed using the frameworj Ionic 1 and
 
 The objective of this project was to improve my technique in the development of mobile applications.
 
-This application presented very real challenges such as offline access to SQLite database and download of custom images to providers of astronomical images and celestial maps in real time. What's more, it was great learning for the definition and coding of interactive user interface, such as lists, combos, menus, display of images and zoom by touching the screen.
+This application presented very real challenges such as offline access to SQLite database and download of custom images to providers of astronomical images and celestial charts in real time. What's more, it was great learning for the definition and coding of interactive user interface, such as lists, combos, menus, display of images and zoom by touching the screen.
 
 See screenshots of the application below:
 
