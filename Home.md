@@ -25,3 +25,6 @@ See screenshots of the application below:
 
 6 - Image of Celestial Object with Zoom
 ![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-235044.png)
+
+7 - Celestial Chart Region of Object
+![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20180201-150823.png)
