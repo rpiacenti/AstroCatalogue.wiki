@@ -1,7 +1,7 @@
 Welcome to the AstroCatalogue wiki!
 
 
-![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/atrocatalogue_graph.png)
+![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20180201-143657.png)
 
 ![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-234928.png)
 
