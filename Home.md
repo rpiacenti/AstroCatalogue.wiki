@@ -14,11 +14,11 @@ See screenshots of the application below:
 2 - Presentation Screen
 ![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-234928.png)
 
-3 - Initial Screen Catalogue
-![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-235013.png)
-
-4 - Catalogue Filter
+3 - Catalogue Filter
 ![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161223-000115.png)
+
+4 - List of Objects
+![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-235013.png)
 
 5 - Data and Image Presentation of Celestial Object
 ![](https://github.com/rpiacenti/AstroCatalogue/blob/master/resources/Screenshot_20161222-235035.png)
